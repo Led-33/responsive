@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    /*background: url(../assets/img/fond2.pngimg) no-repeat;*/
+    background-size: 60%;
+    height: 120vh;
+}
+
+/**********
+Navigation bar
+**********/
+.navbar{
+    background-color: rgba(196, 35, 147, 0.767);
+    height: 100px;
+    width: 100%;
+}
+.navbar ul{
+    float: right;
+    margin-right: 20px;
+}
+.navbar ul li{
+    list-style: none;
+    margin: 0 8px;
+    display: inline-block;
+    line-height: 90px;
+}
+.logo{
+    width: 70px;
+    height: auto;
+    padding: 4px 10px 5px 10px;
+    margin: 20px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    padding: 6px 13px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.navbar ul li a.active,
+.navbar ul li a:hover{
+    background: red;
+    border-radius: 4px;
+}
+
+/*********
+Corps du page
+**********/
+@media  (max-width:880px) {
+    body{
+        text-align: center
+    }
+}
+@media  (min-width:880px) {
+    body{
+        text-align: center
+    }
+    .logo{float: left;}
+}
+@media  (max-width:630px) {
+    .navbar{
+        display: block;
+        height: 200px;
+    }
+}
+@media (max-width:565px) {
+    .navbar ul li{
+        list-style: none;
+        margin: 0 2px;
+        display:block;
+        line-height: 250%;
+    }
+    .navbar{
+        display: block;
+        height: 300px;
+        background-color: rgba(196, 35, 147, 0.767);
+    }
+    .navbar ul{
+        float: initial;
+        margin: 0;
+}
+}
+.menu .menu-plat .plat{
+    display: inline-block;
+    margin: 25px;
+    padding: 45px;
+}
+.menu .menu-plat .plat img{
+    height: 300px;
+    width: 300px;
+}
+.text-bienvenu{
+    text-align: center;
+}
+.text-bienvenu h2{
+    font-size: 45px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+}
+.text-bienvenu p{
+    font-size: 20px;
+}
+.plat h4,.plat .ingredients,.plat .prix{
+    text-align: center;
+}
+.plat h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    margin: 4px;
+}
+.ingredients{
+    font-size: 20px;
+    margin: 5px;
+}
+.prix{
+    text-decoration: dotted;
+    font-size: 30px;
+}
+.pied .blabla .address,.pied .blabla .phone{
+    width: 30px;
+    height: 30px;
+}
+.pied .blabla img{
+    width: 30px;
+    height: 20px;
+}
+.pied .blabla,.pied .reseaux{
+    display: inline-block;
+    margin: 20px 70px 20px 70px;
+    padding: 10px;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+.text-pied{
+    text-align: center;
+    font-size: 19px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 15px;
+}
+footer{
+    background: rgb(124, 8, 70);
+    color: #fff;
+}
+.twitter img,.facebook img,.instagram img,.linkedin img{
+    margin: 5px;
+    width: 40px;
+    height: 40px;
+}
+footer h4{
+    font-size: 25px;
+    margin: 5px;
+}
+.text-pied a{
+    text-decoration: none;
+    font-size: 20px;
+    color: red;
+}
